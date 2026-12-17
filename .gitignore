@@ -1,1 +1,20 @@
-.idea
+# Secrets & local configs (templates committed as *.dist / *.dist.*)
+.env
+.env.*
+!.env*.dist
+*.vault
+.gpg-pass
+config.yml
+config.conf
+!*.dist
+!*.dist.*
+
+# Local developer tools & IDE
+.idea/
+.vscode/
+local/
+scripts/local/
+*.bak
+*.log
+.DS_Store
+Thumbs.db

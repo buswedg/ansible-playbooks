@@ -2,3 +2,7 @@ config.conf
 config.yml
 .gpg-pass
 .gpg-pass.vault
+
+# Local developer tools and private runners
+local/
+scripts/local/

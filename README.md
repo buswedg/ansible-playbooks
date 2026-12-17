@@ -1,6 +1,6 @@
 # Ansible Playbooks
 
-A modular collection of standalone Ansible playbooks for Linux host automation, infrastructure maintenance, and encrypted Docker volume backups. Each playbook directory is self-contained with `*.dist.*` configuration templates so machine-specific paths and credentials stay gitignored.
+A modular collection of standalone Ansible playbooks for Linux host automation, provisioning, and infrastructure maintenance. Each playbook directory is self-contained with `*.dist.*` configuration templates so machine-specific paths and credentials stay gitignored.
 
 ---
 
